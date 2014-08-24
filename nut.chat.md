@@ -1,11 +1,10 @@
-# nut.chat
 This library provides function to handle character chatting. This makes it easier to determine how a chat type is displayed, the range for the chat mode, and more.
 
-## Methods
+# Methods
 * `nut.chat.register(string chatType, table data)`
  * Purpose: Registers a new chat type using the ChatType structure.
 
-## Structures
+# Structures
 ##### ChatType Structure
 * `canHear` - A function that has the speaker and listener (both players) passed. Return true or false to determine if the chat message could be seen. This can also be a number to determine a range (in Source units) or omitted to always show.
 * `color` - This color property is only needed if used with `onChatAdd`, but determines the primary chat message color.
