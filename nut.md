@@ -5,6 +5,7 @@ The "nut" table is a shared table that holds all of the various information for 
 * [nut.attribs](nut.attribs)
 * [nut.bar](nut.bar)
 * [nut.char](nut.char)
+* [nut.chat](nut.chat)
 * [nut.config](nut.config)
 * [nut.data](nut.data)
 * [nut.db](nut.db)
