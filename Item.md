@@ -17,29 +17,29 @@ By having the Item Object, Each item in the gamemode is very unqiue, which means
 
 
 # Methods
-* `character:getID()`
+* `item:getID()`
  * Returns the `id` property.
-* `character:getDesc()`
+* `item:getDesc()`
  * Returns the description of the item.
-* `character:print()`
+* `item:print()`
  * Prints simple data of object. (tostring only returns id).
-* `character:printData()`
+* `item:printData()`
  * Prints all data of the item object.
-* `character:call()`
+* `item:call()`
  * Calls the function of the item.
-* `character:hook()`
+* `item:hook()`
  * Calls the hook of the function of the item.
-* `character:getOwner()`
+* `item:getOwner()`
  * Returns the actual owner(player) of the item.
-* `character:setData()`
+* `item:setData()`
  * Sets persisting value to the item object.
-* `character:getData()`
+* `item:getData()`
  * Gets persisting value of the item object.
-* `character:remove()`
+* `item:remove()`
  * Removes Item Object.
-* `character:spawn()`
+* `item:spawn()`
  * Spawn item on the world.
-* `character:getEntity()`
+* `item:getEntity()`
  * Gets the current entity that the item object is posessing on.
-* `character:transfer()`
+* `item:transfer()`
  * Transfers the item to the other [Inventory](https://github.com/Chessnut/NutScript/wiki/Inventory) Object.
