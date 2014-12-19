@@ -1,0 +1,45 @@
+# Information
+The item object is pretty important object in the NutScript framework. If you're making some item based roleplay like STALKER, Metro or CityRP, You must look at this document pretty well.
+
+The item object can be accessed by traversal of inventory object or by specifiyng the id of the item. Remember, Item is "Object". It's not just group of table just like NS 1.0.
+
+By having the Item Object, Each item in the gamemode is very unqiue, which means you can make every item special without making another items in a row. But, To make more awesome stuffs with NS 1.1's Item System, You need to understand how it's working first.
+
+# Properties
+* `id`
+ * This is the numeric key for the item in the database. This is unique for each item and is shared.
+* `uniqueID`
+ * This is the string for the item in the database. This is referring the actual item data.
+* `data`
+ * This is the table for the item in the database. You can access/set variables on the specific item with ItemObject:getData(key), ItemObject:setData(key, value).
+* `invID`
+ * This is the numeric value for the item in the database. This value displays where is item is parented. If the invID is 0 or nil, The item is on the ground or in the virtual space. The position value is **gridX** and **gridY**
+
+
+# Methods
+* `character:getID()`
+ * Returns the `id` property.
+* `character:getDesc()`
+ * Returns the description of the item.
+* `character:print()`
+ * Prints simple data of object. (tostring only returns id).
+* `character:printData()`
+ * Prints all data of the item object.
+* `character:call()`
+ * Calls the function of the item.
+* `character:hook()`
+ * Calls the hook of the function of the item.
+* `character:getOwner()`
+ * Returns the actual owner(player) of the item.
+* `character:setData()`
+ * Sets persisting value to the item object.
+* `character:getData()`
+ * Gets persisting value of the item object.
+* `character:remove()`
+ * Removes Item Object.
+* `character:spawn()`
+ * Spawn item on the world.
+* `character:getEntity()`
+ * Gets the current entity that the item object is posessing on.
+* `character:transfer()`
+ * Transfers the item to the other [Inventory](https://github.com/Chessnut/NutScript/wiki/Inventory) Object.
