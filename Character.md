@@ -11,12 +11,12 @@ The character object can be accessed using `client:getChar()` where client is th
 
 # Methods
 * `character:getID()`
-** Returns the `id` property.
+ * Returns the `id` property.
 * `character:save([callback])`
-** Server-side method that saves all the character information to the database. This does nothing for a bot's character. Once the save is complete, a callback if provided will be called.
+ * Server-side method that saves all the character information to the database. This does nothing for a bot's character. Once the save is complete, a callback if provided will be called.
 * `character:sync([receiver])`
-** Synchronizes the character's information to the receiver. If the receiver is nil, then everyone will receive the character's information. If a player is provided, only that player will receive the information. If the receiver is any other value, then only public variables are sent.
+ * Synchronizes the character's information to the receiver. If the receiver is nil, then everyone will receive the character's information. If a player is provided, only that player will receive the information. If the receiver is any other value, then only public variables are sent.
 * `character:setup(noNetworking)`
-** The character's owner will have their model, character, and faction set. If _noNetworking_ is true, then the character will not be synchronized for everyone.
+ * The character's owner will have their model, character, and faction set. If _noNetworking_ is true, then the character will not be synchronized for everyone.
 * `character:getPlayer()`
-** Returns the player who owns the character.
+ * Returns the player who owns the character.
