@@ -1,0 +1,53 @@
+# Information
+The Inventory object is pretty important object in the NutScript framework. Not only character's inventory, it can be used on many entity/stuffs in the gamemode. 
+
+Having Inventory as Object has few advantages:
+1. Good Extensibility
+2. Good Adaptability
+3. Easy to Manage Items
+
+To use Inventory Object to other, All you need to do is just create the inventory and assign the inventory on the entity/object.
+
+# Properties
+* `id`
+ * This is the numeric key for the inventory in the database. This is unique for each item and is shared.
+* `slots`
+ * This is the table for the inventory in the database. This table contains List of Item Objects that inventory contains.
+* `w` `h`
+ * This is the numeric value for the inventory in the database. This is the size of the inventory, which means the amount of items that the inventory object can hold.
+
+# Methods
+* `inventory:getSize()`
+ * Returns the size of the inventory object.
+* `inventory:print()`
+ * Prints the simple information of the inventory object.
+* `inventory:findError()`
+ * Find and Prints the error of the inventory object.
+* `inventory:printAll()`
+ * Prints the all content of the inventory object.
+* `inventory:setOwner()`
+ * Sets the owner of the inventory object.
+* `inventory:canItemFit()`
+ * Returns whether the provided item size on the providied position can fit on current inventory or not.
+* `inventory:findEmptySlot()`
+ * Returns the x and y slot poistion for the provided size of the item.
+* `inventory:getItemAt()`
+ * Returns the item object at the provided position.
+* `inventory:remove()`
+ * Removes certain class of the item in the inventory.
+* `inventory:getReceiver()`
+ * Get the networking recipicient filter of the inventory.
+* `inventory:getItemByID()`
+ * Searches the inventory slots with the provided item class and returns the found item object. 
+* `inventory:getItems()`
+ * Gets all items in the inventory (If there is another inventory object in the inventory, includes their contents in the result if the recursive search is not supressed.)
+* `inventory:getBags()`
+ * Gets all other inventory objects in the current inventory object's slots.
+* `inventory:hasItem()`
+ * Returns whether current inventory object has the item or not.
+* `inventory:sendSlot()`
+ * Sends an item to current/another inventory slot.
+* `inventory:add()`
+ * Adds new/existing item on the current inventory object.1
+* `inventory:sync()`
+ * Synchronizes the inventory's information to the receiver. If the receiver is nil, then everyone will receive the inventory's information. If a player is provided, only that player will receive the information. If the receiver is any other value, then only public variables are sent.
