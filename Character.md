@@ -5,9 +5,9 @@ The character object can be accessed using `client:getChar()` where client is th
 
 # Properties
 * `id`
-** This is the numeric key for the character in the database. This is unique for each character and is shared.
+ * This is the numeric key for the character in the database. This is unique for each character and is shared.
 * `vars`
-** A table for all character variables set up by `nut.char.registerVar`
+ * A table for all character variables set up by `nut.char.registerVar`
 
 # Methods
 * `character:getID()`
