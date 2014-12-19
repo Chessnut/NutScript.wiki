@@ -20,3 +20,21 @@ The character object can be accessed using `client:getChar()` where client is th
  * The character's owner will have their model, character, and faction set. If _noNetworking_ is true, then the character will not be synchronized for everyone.
 * `character:getPlayer()`
  * Returns the player who owns the character.
+* `character:setName(name)`
+ * Sets the name of the character to the provided string.
+* `character:setDesc(description)`
+ * Sets the character's description to the description provided.
+* `character:setModel(model)`
+ * Sets the character owner's model to the model provided.
+* `character:setClass(classID)`
+ * Is similar to setting the team, but with a class.
+* `character:setFaction(factionID)`
+ * Changes the character owner's team to the faction provided.
+* `character:setAttribs(attributes)`
+ * Attributes is the table that controls all attribute values.
+* `character:setMoney(amount)`
+ * Sets the character's money to the numeric amount provided.
+* `character:giveMoney(amount)`
+ * Adds the numeric amount provided to the character's money.
+* `character:takeMoney(amount)`
+ * Takes the absolute value of the numeric amount provided then subtracts that value from the character's current money.
