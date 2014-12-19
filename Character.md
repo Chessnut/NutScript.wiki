@@ -42,6 +42,12 @@ The character object can be accessed using `client:getChar()` where client is th
  * Sets a networked variable for the character that is also stored in the database.
 * `character:setVar(key, value)`
  * Similar to setting data, but the value is _not_ saved to the database.
+* `character:getAttrib(key[, default])
+ * Returns a set attribute value or the default value if nil.
+* `character:updateAttrib(key, value)`
+ * A server-side only function to add a value to the current attribute value.
+* `character:setAttrib(key, value)`
+ * A server-side function to set an attribute to a certain value.
 * `character:getName()`
  * Returns the character's name as a string.
 * `character:getDesc()`
