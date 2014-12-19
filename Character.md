@@ -38,3 +38,25 @@ The character object can be accessed using `client:getChar()` where client is th
  * Adds the numeric amount provided to the character's money.
 * `character:takeMoney(amount)`
  * Takes the absolute value of the numeric amount provided then subtracts that value from the character's current money.
+* `character:setData(key, value)`
+ * Sets a networked variable for the character that is also stored in the database.
+* `character:setVar(key, value)`
+ * Similar to setting data, but the value is _not_ saved to the database.
+* `character:getName()`
+ * Returns the character's name as a string.
+* `character:getDesc()`
+ * Returns the character's description as a string.
+* `character:getModel([default])`
+ * Returns the character's set model as a string or falls back on the default if provided.
+* `character:getClass([default])`
+ * Returns the character's set class as a number or falls back on the default if provided.
+* `character:getFaction()`
+ * Returns the character's set faction as a number or falls back to 0 if nil.
+* `character:getAttribs([default])`
+ * Returns the character's attributes table or falls back on the default if provided.
+* `character:getMoney()`
+ * Returns the character's money as a number.
+* `character:getData(key[, default])`
+ * Returns a set data value from the key, but if the value is nil then the default will be returned if provided.
+* `character:getVar(key[, default])`
+ * Returns a set variable from the key, but if the value is nil then the default will be returned if provided.
