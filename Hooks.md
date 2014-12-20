@@ -1,5 +1,5 @@
-SERVERSIDE
-boolean "OnPickupMoney", activator, self 
+# SERVERSIDE
+1. _boolean_ **OnPickupMoney** `activator` `self` 
 If the hook returns false, player can’t pickup the money.
 boolean  "CanPlayerThrowPunch", self.Owner
 If the hook returns false, player can’t do punch attack.
@@ -119,7 +119,7 @@ If the hook returns false, the player can’t buy item to the vendor.
 void "OnCharTradeVendor", client, entity, x, y, bagInv, items[1]
 This hook is called when player traded an item with the trader.
 
-CLIENTSIDE
+# CLIENTSIDE
 void "LoadFonts", fontName
 This hook get fired when the script loads the font.
 void "BuildHelpMenu", tabs
@@ -149,9 +149,8 @@ This hook gets the sound’s path for cycling the weapon.
 string "WeaponSelectSound"
 This hook gets the sound’s path for selecting the weapon.
 
-SHARED
+# SHARED
 void "PlayerStaminaLost", client
 This hook is called when player lost his/her stamina.
 boolean "StorageCanTransfer", inventory, client, oldX, oldY, x, y, newInvID
 If the hook returns false, the player can’t transfer item to the storage.
-
