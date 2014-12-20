@@ -1,6 +1,6 @@
 # SERVERSIDE
-1. _boolean_ **OnPickupMoney** `activator` `self` 
-If the hook returns false, player can’t pickup the money.
+-_boolean_ **OnPickupMoney** `activator` `self` 
+ -If the hook returns false, player can’t pickup the money.
 boolean  "CanPlayerThrowPunch", self.Owner
 If the hook returns false, player can’t do punch attack.
 float "PlayerGetFistDamage", self.Owner, damage
