@@ -24,9 +24,6 @@ If the hook returns false, player can’t knock the door.
 * boolean "PlayerCanOpenShipment" `Shipment Opening Player` `Shipment Entity`  
 If the hook returns false, player can’t open the shipment.
 
-* void "CharacterLoaded" `Loaded Character Object`  
-This hook get fired when the player loaded his/her character.
-
 * boolean "CanPlayerUseDoor" `Interacting Player` `Interacted Entity`  
 If the hook returns false, player can’t interact with the door.
 
@@ -224,6 +221,9 @@ This hook gets the sound’s path for cycling the weapon.
 This hook gets the sound’s path for selecting the weapon.
 
 # SHARED
+* void "CharacterLoaded" `Loaded Character Object`  
+This hook get fired when the player loaded his/her character.
+
 * void "PlayerStaminaLost" `Player`  
 This hook is called when player lost his/her stamina.
 
