@@ -1,3 +1,10 @@
+# Information
+In any gamemode, they uses pretty much hook. Since Nutscript is Open-Sourced Framework Project, NutScript has plenty of hooks to use. This list of hooks displaying what hooks NutScript is currently using, requesting. 
+
+You may find some of hooks are useful for your plugin/schema, You may find some interesting hook to test it out. I tried to provide more information about NutScript's hook to make you add some stuffs without testing how the hook is working.
+
+If there is missing/weak information about certain hook, Feel free to notify us via Steam or GitHub.
+
 # SERVERSIDE
 * _boolean_ **OnPickupMoney** `Entity Activator` `Money Entity`  
 If the hook returns false, player can’t pickup the money.
