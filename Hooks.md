@@ -2,22 +2,22 @@
 * _boolean_ **OnPickupMoney** `Entity Activator` `Money Entity`  
 If the hook returns false, player can’t pickup the money.
 
-* boolean  "CanPlayerThrowPunch" `Punching Player`
+* boolean  "CanPlayerThrowPunch" `Punching Player`  
 If the hook returns false, player can’t do punch attack.
 
 * float "PlayerGetFistDamage" `Punching Player` `Original Damage`  
 Gets the fist’s damage.
 
-* void "PlayerThrowPunch" `Punching Player` `Punch Trace`
+* void "PlayerThrowPunch" `Punching Player` `Punch Trace`  
 This hook get fired when the player done with his/her punch damage.
 
-* boolean "PlayerCanKnock" `Knocking Player` `Knocked Entity`
+* boolean "PlayerCanKnock" `Knocking Player` `Knocked Entity`  
 If the hook returns false, player can’t knock the door.
 
-* boolean "PlayerCanOpenShipment" `Shipment Opening Player` `Shipment Entity` 
+* boolean "PlayerCanOpenShipment" `Shipment Opening Player` `Shipment Entity`  
 If the hook returns false, player can’t open the shipment.
 
-* void "CharacterLoaded" `Loaded Character Object`
+* void "CharacterLoaded" `Loaded Character Object`  
 This hook get fired when the player loaded his/her character.
 
 * boolean "CanPlayerUseDoor" `Interacting Player` `Interacted Entity`  
@@ -38,13 +38,13 @@ This hook gets the text of the message that other player sent.
 * void "PostPlayerSay" `Spoken Player` `Message` `Chat Type` `Is Anonymous?`  
 This hook is called when player spoken a word.
 
-* void "PostPlayerLoadout" `Spawned Player`
+* void "PostPlayerLoadout" `Spawned Player`  
 This hook is called right after “PlayerLoadout” hook is called.
 
-* string "GetPlayerDeathSound" `Died Player`
+* string "GetPlayerDeathSound" `Died Player`  
 This hook gets the sound’s path for player’s death sound.
 
-* string "GetPlayerPainSound" `Injured Player`
+* string "GetPlayerPainSound" `Injured Player`  
 This hook gets the sound’s path for player’s pain moaning sound.
 
 * void "LoadData"  
@@ -68,7 +68,7 @@ This hook is called when player used the business menu.
 * void "OnCreateShipment" `Player` `Ordered Shipment Entity`  
 This hook is called when player ordered a shopment from the shipment menu.
 
-* void "CharacterRestored" `Restored Character Object`
+* void "CharacterRestored" `Restored Character Object`  
 This hook is called when player’s character is restored from character cache.
 
 * string "GetDefaultCharName" `Character Owner Player` `Faction Data`  
@@ -186,7 +186,7 @@ The developer can use this hook to add more information on F1 screen.
 * void "CreateCharInfo" `Panel Object`  
 The developer can use this hook to add more information on F1 screen.
 
-void "OnCharInfoSetup" `Panel Object`
+* void "OnCharInfoSetup" `Panel Object`  
 The developer can use this hook to add more information on F1 screen.
 
 * void "CreateMenuButtons" `Panel Object`  
