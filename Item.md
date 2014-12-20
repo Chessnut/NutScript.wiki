@@ -5,6 +5,10 @@ The item object can be accessed by traversal of inventory object or by specifiyn
 
 By having the Item Object, Each item in the gamemode is very unqiue, which means you can make every item special without making another items in a row. But, To make more awesome stuffs with NS 1.1's Item System, You need to understand how it's working first.
 
+# Accessing Items
+nut.item.instances[itemID]
+nut.item.list[itemID]
+
 # Properties
 * `id`
  * This is the numeric key for the item in the database. This is unique for each item and is shared.
