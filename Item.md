@@ -47,3 +47,5 @@ To get specific item Class's data = nut.item.list[Item Class ID]
  * Gets the current entity that the item object is posessing on.
 * `item:transfer(invID, x, y, client, noReplication, isLogical)`
  * Transfers the item to the other [Inventory](https://github.com/Chessnut/NutScript/wiki/Inventory) Object.
+
+# Examples
