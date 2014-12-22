@@ -56,3 +56,5 @@ To access specific inventory = nut.item.inventories[inventoryID]
  * Adds new/existing item on the current inventory object.1
 * `inventory:sync()`
  * Synchronizes the inventory's information to the receiver. If the receiver is nil, then everyone will receive the inventory's information. If a player is provided, only that player will receive the information. If the receiver is any other value, then only public variables are sent.
+
+# Examples
