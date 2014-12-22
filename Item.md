@@ -25,25 +25,25 @@ To get specific item Class's data = nut.item.list[Item Class ID]
  * Returns the `id` property.
 * `item:getDesc()`
  * Returns the description of the item.
-* `item:print()`
+* `item:print(isDetail)`
  * Prints simple data of object. (tostring only returns id).
 * `item:printData()`
  * Prints all data of the item object.
-* `item:call()`
+* `item:call(method, client, entity, ...)`
  * Calls the function of the item.
-* `item:hook()`
+* `item:hook(name, func)`
  * Calls the hook of the function of the item.
 * `item:getOwner()`
  * Returns the actual owner(player) of the item.
-* `item:setData()`
+* `item:setData(key, value, receivers, noSave, checkEntity)`
  * Sets persisting value to the item object.
-* `item:getData()`
+* `item:getData(key, [default])`
  * Gets persisting value of the item object.
 * `item:remove()`
  * Removes Item Object.
-* `item:spawn()`
+* `item:spawn(spawnPosition, spawnAngles)`
  * Spawn item on the world.
 * `item:getEntity()`
  * Gets the current entity that the item object is posessing on.
-* `item:transfer()`
+* `item:transfer(invID, x, y, client, noReplication, isLogical)`
  * Transfers the item to the other [Inventory](https://github.com/Chessnut/NutScript/wiki/Inventory) Object.
