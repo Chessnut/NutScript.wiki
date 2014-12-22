@@ -37,6 +37,7 @@ To get specific item Class's data = nut.item.list[Item Class ID]
  * Returns the actual owner(player) of the item.
 * `item:setData(key, value, receivers, noSave, checkEntity)`
  * Sets persisting value to the item object.
+ * [Example 1](https://github.com/rebel1324/modernrp/blob/master/plugins/radio/items/sh_radio.lua)
 * `item:getData(key, [default])`
  * Gets persisting value of the item object.
 * `item:remove()`
