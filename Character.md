@@ -68,3 +68,5 @@ The character object can be accessed using `client:getChar()` where client is th
  * Returns a set variable from the key, but if the value is nil then the default will be returned if provided.
 * `character:getInv()`
  * Returns an [Inventory](https://github.com/Chessnut/NutScript/wiki/Inventory) object that the character owns.
+
+# Examples
