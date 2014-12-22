@@ -24,35 +24,35 @@ To access specific inventory = nut.item.inventories[inventoryID]
 # Methods
 * `inventory:getSize()`
  * Returns the size of the inventory object.
-* `inventory:print()`
+* `inventory:print(printPos?)`
  * Prints the simple information of the inventory object.
 * `inventory:findError()`
  * Find and Prints the error of the inventory object.
 * `inventory:printAll()`
  * Prints the all content of the inventory object.
-* `inventory:setOwner()`
+* `inventory:setOwner(client)`
  * Sets the owner of the inventory object.
-* `inventory:canItemFit()`
+* `inventory:canItemFit(x, y, w, h, item2)`
  * Returns whether the provided item size on the providied position can fit on current inventory or not.
-* `inventory:findEmptySlot()`
+* `inventory:findEmptySlot(w, h, onlyMain)`
  * Returns the x and y slot poistion for the provided size of the item.
-* `inventory:getItemAt()`
+* `inventory:getItemAt(x, y)`
  * Returns the item object at the provided position.
 * `inventory:remove()`
  * Removes certain class of the item in the inventory.
 * `inventory:getReceiver()`
  * Get the networking recipicient filter of the inventory.
-* `inventory:getItemByID()`
+* `inventory:getItemByID(itemClass)`
  * Searches the inventory slots with the provided item class and returns the found item object. 
-* `inventory:getItems()`
+* `inventory:getItems(onlyMain)`
  * Gets all items in the inventory (If there is another inventory object in the inventory, includes their contents in the result if the recursive search is not supressed.)
 * `inventory:getBags()`
  * Gets all other inventory objects in the current inventory object's slots.
-* `inventory:hasItem()`
+* `inventory:hasItem(itemClass, itemData)`
  * Returns whether current inventory object has the item or not.
-* `inventory:sendSlot()`
+* `inventory:sendSlot(x, y, item)`
  * Sends an item to current/another inventory slot.
-* `inventory:add()`
+* `inventory:add(itemClass, quantity, itemData, x, y, noReplication)`
  * Adds new/existing item on the current inventory object.1
 * `inventory:sync()`
  * Synchronizes the inventory's information to the receiver. If the receiver is nil, then everyone will receive the inventory's information. If a player is provided, only that player will receive the information. If the receiver is any other value, then only public variables are sent.
