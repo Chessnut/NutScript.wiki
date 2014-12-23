@@ -9,4 +9,4 @@
 * [Item](Item)
 
 ## Hooks
-* [Server](Hooks/Server)
+* [Server](Hooks-Server)
