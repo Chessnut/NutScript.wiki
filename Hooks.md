@@ -72,16 +72,16 @@ This hook is called when player used the business menu.
 * void "OnCreateShipment" `Player` `Ordered Shipment Entity`  
 This hook is called when player ordered a shopment from the shipment menu.
 
-* void "CharacterRestored" `Restored Character Object`  
+* void "CharacterRestored" `Restored Character Index`  
 This hook is called when player’s character is restored from character cache.
 
 * string "GetDefaultCharName" `Character Owner Player` `Faction Data`  
 This hook gets the default character’s name of the faction.
 
-* boolean "CanPlayerUseChar" `Character Owner Player` `Character Object`   
+* boolean "CanPlayerUseChar" `Character Owner Player` `Character Index`   
 If the hook returns false, player can’t use the character.
 
-* void "PlayerLoadedChar" `Player` `Loading Character Object` `Previous(Current) Character`  
+* void "PlayerLoadedChar" `Player` `Loading Character Index` `Previous(Current) Character`  
 This hook is called when player loaded the character.
 
 * void "AdjustCreationData" `Player` `Previous Data` `New Data`  
@@ -90,7 +90,7 @@ This hook is called when player created the character. You can use this hook to 
 * void "OnCharDelete" `Player` `Character ID` `Is Current Character?`  
 This hook is called when player deletes his/her own character.
 
-* void "OnCharVarChanged" `Character Object` `Key` `Previous Variable` `Changed Variable`  
+* void "OnCharVarChanged" `Character Index` `Key` `Previous Variable` `Changed Variable`  
 This hook is called when the variable of character is changed by the server.
 
 * string "OnChatReceived" `Player` `Chat Type` `Message` `Is Anonymous?`  
@@ -123,10 +123,10 @@ This hook is called when the server’s plugings are initialized.
 * void "PluginUnloaded" uniqueID  
 This hook is called when the plugin is unloaded.
 
-* boolean "CharacterPreSave" `Saving Character Object`  
+* boolean "CharacterPreSave" `Saving Character Index`  
 This hook is called right before character is saved.
 
-* void "CharacterPostSave" `Saved Character Object`  
+* void "CharacterPostSave" `Saved Character Index`  
 This hook is called after the character is saved.
 
 * void "InitializedConfig" `Confing Data`  
@@ -221,7 +221,7 @@ This hook gets the sound’s path for cycling the weapon.
 This hook gets the sound’s path for selecting the weapon.
 
 # SHARED
-* void "CharacterLoaded" `Loaded Character Object`  
+* void "CharacterLoaded" `Loaded Character Index`  
 This hook get fired when the player loaded his/her character.
 
 * void "PlayerStaminaLost" `Player`  
