@@ -1,7 +1,8 @@
 # Information
 The following are server-side hooks. These hooks are only called in server-side files (files that begin with sv_ indicate a server-side file). These hooks can be added on to in schemas by defining `function SCHEMA:HookName(arguments)`. Plugins follow a similar pattern, but `SCHEMA` is replaced with `PLUGIN`.
 
-# Hooks
+***
+
 * _boolean_ **OnPickupMoney** `Entity Activator` `Money Entity`  
 If the hook returns false, player can’t pickup the money.
 
