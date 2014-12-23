@@ -39,9 +39,11 @@ The character object can be accessed using `client:getChar()` where client is th
 * `character:takeMoney(amount)`
  * Takes the absolute value of the numeric amount provided then subtracts that value from the character's current money.
 * `character:setData(key, value)`
- * Sets a networked variable for the character that is also stored in the database.
-* `character:setVar(key, value)`
- * Similar to setting data, but the value is _not_ saved to the database.
+ * Sets a networked variable for the character that is also _stored_ in the database.
+**WARNING: ** This function is _LOCAL_. Which means the var will be networked only for the owner of character. To make this var networked public, you need to put "player.getAll()" on recipentFilter.
+* `character:setVar(key, value, isServerVar, recipientFilter)`
+ * Similar to setting data, but the value is _not_ saved to the database.  
+**WARNING: ** This function is _LOCAL_. Which means the var will be networked only for the owner of character. To make this var networked public, you need to put "player.getAll()" on recipentFilter.
 * `character:getAttrib(key[, default])
  * Returns a set attribute value or the default value if nil.
 * `character:updateAttrib(key, value)`
@@ -62,9 +64,9 @@ The character object can be accessed using `client:getChar()` where client is th
  * Returns the character's attributes table or falls back on the default if provided.
 * `character:getMoney()`
  * Returns the character's money as a number.
-* `character:getData(key[, default])`
+* `character:getData(key, [default])`
  * Returns a set data value from the key, but if the value is nil then the default will be returned if provided.
-* `character:getVar(key[, default])`
+* `character:getVar(key, [default])`
  * Returns a set variable from the key, but if the value is nil then the default will be returned if provided.
 * `character:getInv()`
  * Returns an [Inventory](https://github.com/Chessnut/NutScript/wiki/Inventory) object that the character owns.
