@@ -8,4 +8,5 @@
 * [Inventory](Inventory)
 * [Item](Item)
 
+## Hooks
 * [Hooks](Hooks)
