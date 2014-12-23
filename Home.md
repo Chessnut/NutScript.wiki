@@ -8,6 +8,6 @@ Welcome to the NutScript wiki! Here, you will find Lua documentation for the var
 * [Hooks](Hooks)
 
 ### Meta Objects
-* [Chracter Object](Chracter)
+* [Character Object](Character)
 * [Inventory Object](Inventory)
 * [Item Object](Item)
