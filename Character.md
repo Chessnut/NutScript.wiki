@@ -38,7 +38,7 @@ The character object can be accessed using `client:getChar()` where client is th
  * Adds the numeric amount provided to the character's money.
 * `character:takeMoney(amount)`
  * Takes the absolute value of the numeric amount provided then subtracts that value from the character's current money.
-* `character:setData(key, value)`
+* `character:setData(key, value, isServerVar, recipientFilter)`
  * Sets a networked variable for the character that is also _stored_ in the database.
 **WARNING: ** This function is _LOCAL_. Which means the var will be networked only for the owner of character. To make this var networked public, you need to put "player.getAll()" on recipentFilter.
 * `character:setVar(key, value, isServerVar, recipientFilter)`
