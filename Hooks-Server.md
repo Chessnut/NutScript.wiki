@@ -63,8 +63,8 @@ This hook is called when player is done performing the sequence.
 * boolean "CanPlayerUseBusiness" `Player` `Item ID`  
 If the hook returns false, player can’t use the business menu.
 
-* void "OnPlayerUseBusiness" `Player` `Purchased Item`  
-This hook is called when player used the business menu.
+* void "OnTakeShipmentItem" `Player` `Item ID` `Amount`  
+This hook is called when player take items from the shipment.
 
 * void "OnCreateShipment" `Player` `Ordered Shipment Entity`  
 This hook is called when player ordered a shopment from the shipment menu.
