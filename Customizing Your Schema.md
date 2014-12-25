@@ -50,5 +50,8 @@ Faction whitelist
 ### Class Usage
 
 # Installing Plugins
+## Installing Manually.
 You can get plugins in here
 and place those stuffs in `plugins` folder.
+
+## Installing from Cloud Repo.
