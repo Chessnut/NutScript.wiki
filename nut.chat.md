@@ -7,7 +7,7 @@ This library provides function to handle character chatting. This makes it easie
  * _Purpose_: Sends a chat message using the provided chatType.
 
 # Structures
-##### ChatType Structure
+### ChatType Structure
 * `canHear` - A function that has the speaker and listener (both players) passed. Return true or false to determine if the chat message could be seen. This can also be a number to determine a range (in Source units) or omitted to always show.
 * `color` - This color property is only needed if used with `onChatAdd`, but determines the primary chat message color.
 * `format` - A string only needed if used with `onChatAdd`; determines the way a chat message is structure. For example, a message that says _John Doe proclaims "Something"_ would have the format `"%s proclaims \"%s\""`
