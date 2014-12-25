@@ -72,3 +72,24 @@ end
 
 print("Repaired all Items in Inventory ID: ".. id)
 ```
+
+### Get All Bags
+```
+function META:getBags()
+	local invs = {}
+
+	for k, v in pairs(self.slots) do
+		for k2, v2 in pairs(v) do
+			local isBag = v2.data.id
+
+			if (!table.HasValue(invs, isBag)) then
+				if (isBag and isBag != self:getID()) then
+					table.insert(invs, isBag)
+				end
+			end
+		end
+	end
+
+	return invs
+end
+```
