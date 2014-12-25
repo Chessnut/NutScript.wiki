@@ -2,7 +2,7 @@ This library provides function to handle attribute of the character object. With
 
 # Methods
 * `nut.attribs.setup(client)`
- * Setups client's attribute.
+ * Loads all of the attribute effects for the player.
 
 # Extensions
 ### Player
