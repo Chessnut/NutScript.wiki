@@ -1,4 +1,4 @@
-This library is _**CLIENTSIDE**_ library that allows you register and manage new bars on top right corner. Also this library can be overridden in the schema. If you're caring about the consistency of theme, Override `nut.bar.draw` and `nut.bar.drawAction`.
+This library is _**CLIENTSIDE**_ library that allows you register and manage new bars on top right corner. Also this library can be overridden in the schema. If you're care about the consistency of theme so much, Override `nut.bar.draw` and `nut.bar.drawAction`.
 
 # Methods
 * `nut.bar.add(getValue, color, priority, identifier)`
