@@ -22,23 +22,33 @@ Remember, If your item lua file's name is `sh_XXX`, XXX is the classID of the It
 This step will be described on down below.
 
 ### Creating Item
-
-### Examples
+Unless you're making new template/unique item everytime, Making new item won't be that hard. But, Still, There is pretty much ways to create Items.
+* Creating Lua Generated Item  
+In Nutscript, You can create new items with lua. This means you can create many items just like batch process. But, This is pretty hard to describe. If you're skilled enough, You can understand the meaning of this feature by looking at [Example](https://github.com/rebel1324/modernrp/blob/master/plugins/newcitizen/sh_generateitem.lua).
+* Creating Base-Derived Item  
+This is Typical and Most-used way to create new items. To create Base-Derived Items, You need to create new folder  on `schema/items`.
+* Creating Unique Item  
+Code Items, nigga.
 
 ## Adding Attributes
 ### Attribute Setup
+Before setting up new attribute, You must think the attribute is necessary and reasonable. You must add **FUNCTIONAL** attribute on your schema. 
 
 ### Attribute Usage
-
-### Examples
+You can use attribute as perk or something mate
 
 ## Adding Factions
 ### Faction Setup
+To setup faction
 
 ### Faction Usuage
-
-### Examples
+Faction whitelist 
 
 ## Adding Classes
+### Class Setup
+
+### Class Usage
 
 # Installing Plugins
+You can get plugins in here
+and place those stuffs in `plugins` folder.
