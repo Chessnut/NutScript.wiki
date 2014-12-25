@@ -8,7 +8,7 @@ By having the Item Object, Each item in the gamemode is very unqiue, which means
 # Creating New Items
 [Customizing Your Schema: Adding New Items](https://github.com/Chessnut/NutScript/wiki/Customizing-Your-Schema#adding-items)
 
-# Accessing Item Examples
+# Item Access Examples
 ### Getting Specific Item Data.
 ```
 local item = nut.item.instances[data.id]
