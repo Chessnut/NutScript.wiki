@@ -58,3 +58,22 @@ To access specific inventory = nut.item.inventories[inventoryID]
  * Synchronizes the inventory's information to the receiver. If the receiver is nil, then everyone will receive the inventory's information. If a player is provided, only that player will receive the information. If the receiver is any other value, then only public variables are sent.
 
 # Examples
+## Inventory Item Manipulation
+```
+local inventories =  nut.item.inventories[id]
+local items = self:getInv():getItems(true)
+
+for k, v in pairs(items) do
+	if (v.isWeapon) then
+		if (v.isMelee) then
+			v:setData("quality", 100)
+		elseif (v.isFirearm) then
+			v:setData("jammed", false)
+		end
+
+		v:setData("quality", 100)
+	end
+end
+
+print("Repaired all Items in Inventory ID: ".. id)
+```
