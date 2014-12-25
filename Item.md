@@ -8,9 +8,27 @@ By having the Item Object, Each item in the gamemode is very unqiue, which means
 # Creating New Items
 [Customizing Your Schema: Adding New Items](https://github.com/Chessnut/NutScript/wiki/Customizing-Your-Schema#adding-items)
 
-# Accessing Items
-To get specific item Object's data = nut.item.instances[Item Index ID]  
-To get specific item Class's data = nut.item.list[Item Class ID] 
+# Accessing Item Examples
+### Getting Specific Item Data.
+`
+	local item = nut.item.instances[data.id]
+
+	if (item) then
+		item:setData("cooked", true)
+	end
+`
+### Getting Specific Item Class Data.
+`
+			local itemTable = nut.item.list[unique]
+
+			if (itemTable) then
+				local position = (self:LocalToWorld(self:OBBCenter()) + ...
+				local x, y = position.x, position.y
+
+				nut.util.drawText(itemTable.name, x, y, ...)
+				nut.util.drawText(itemTable.desc, x, y + 16, ...)
+			end		
+`
 
 # Properties
 * `id`
