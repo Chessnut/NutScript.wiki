@@ -12,3 +12,6 @@
 * [Server](Hooks-Server)
 * [Client](Hooks-Client)
 * [Shared](Hooks-Shared)
+
+## Tutorials
+* [Customize](Customizing-Your-Schema)
