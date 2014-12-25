@@ -8,30 +8,6 @@ By having the Item Object, Each item in the gamemode is very unqiue, which means
 # Creating New Items
 [Customizing Your Schema: Adding New Items](https://github.com/Chessnut/NutScript/wiki/Customizing-Your-Schema#adding-items)
 
-# Item Access Examples
-### Getting Specific Item Data.
-```
-local item = nut.item.instances[data.id]
-
-if (item) then
-	item:setData("cooked", true)
-end
-```
-
-### Getting Specific Item Class Data.
-
-```
-local itemTable = nut.item.list[unique]  
-
-if (itemTable) then
-	local position = (self:LocalToWorld(self:OBBCenter()) + ...
-	local x, y = position.x, position.y
-
-	nut.util.drawText(itemTable.name, x, y, ...)
-	nut.util.drawText(itemTable.desc, x, y + 16, ...)
-end		
-```
-
 # Properties
 * `id`
  * This is the numeric key for the item in the database. This is unique for each item and is shared.
@@ -73,3 +49,26 @@ If `checkEntity` is true, When you set the data of the item, It will check the e
  * Transfers the item to the other [Inventory](https://github.com/Chessnut/NutScript/wiki/Inventory) Object.
 
 # Examples
+## Item Access Examples
+### Getting Specific Item Data.
+```
+local item = nut.item.instances[data.id]
+
+if (item) then
+	item:setData("cooked", true)
+end
+```
+
+### Getting Specific Item Class Data.
+
+```
+local itemTable = nut.item.list[unique]  
+
+if (itemTable) then
+	local position = (self:LocalToWorld(self:OBBCenter()) + ...
+	local x, y = position.x, position.y
+
+	nut.util.drawText(itemTable.name, x, y, ...)
+	nut.util.drawText(itemTable.desc, x, y + 16, ...)
+end		
+```
