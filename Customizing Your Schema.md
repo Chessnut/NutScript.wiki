@@ -9,6 +9,12 @@ To run NutScript, You need to create/download schema. If you're skilled enough, 
 # Adding New Stuffs
 If you're running the server, You'll have to try make your server unique to keep new/old players on your server. Here is some guide to add new and possibly unique stuffs on your server.
 
+## Configuration of your schema
+There must be some stuffs that you really don't like in nutscript. To change it by default, you need to create some config files. 
+
+### Creating Config File.
+### Creationg Database File.
+
 ## Adding Items
 ### Creating Base
 You'll make pretty much items with NutScript and Most of items will have pretty similar functions. To make your work less with good efficiency, You'll have to learn how to make base. Here is simple steps to make base.
@@ -50,8 +56,10 @@ Faction whitelist
 ### Class Usage
 
 # Installing Plugins
-## Installing Manually.
+## Installing Manually
 You can get plugins in here
 and place those stuffs in `plugins` folder.
 
-## Installing from Cloud Repo.
+## Creating on your own
+
+## Installing from Cloud Repo
