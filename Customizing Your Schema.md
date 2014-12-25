@@ -13,7 +13,10 @@ If you're running the server, You'll have to try make your server unique to keep
 There must be some stuffs that you really don't like in nutscript. To change it by default, you need to create some config files. 
 
 ### Creating Config File.
+First, you have to create `sh_config.lua` file in `schema/configs` folder. If the folder does not exist, you have to create it.
+
 ### Creationg Database File.
+First, you have to create `sv_database.lua` file in `schema/configs` folder. If the folder does not exist, you have to create it.
 
 ## Adding Items
 ### Creating Base
