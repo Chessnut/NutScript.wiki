@@ -5,6 +5,9 @@ The item object can be accessed by traversal of inventory object or by specifiyn
 
 By having the Item Object, Each item in the gamemode is very unqiue, which means you can make every item special without making another items in a row. But, To make more awesome stuffs with NS 1.1's Item System, You need to understand how it's working first.
 
+# Creating New Items
+[Customizing Your Schema: Adding New Items](https://github.com/Chessnut/NutScript/wiki/Customizing-Your-Schema#adding-items)
+
 # Accessing Items
 To get specific item Object's data = nut.item.instances[Item Index ID]  
 To get specific item Class's data = nut.item.list[Item Class ID] 
