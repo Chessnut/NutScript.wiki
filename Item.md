@@ -36,7 +36,8 @@ To get specific item Class's data = nut.item.list[Item Class ID]
 * `item:getOwner()`
  * Returns the actual owner(player) of the item.
 * `item:setData(key, value, receivers, noSave, checkEntity)`
- * Sets persisting value to the item object.
+ * Sets persisting value to the item object.  
+If `checkEntity` is true, When you set the data of the item, It will check the entity on the ground if the entity is valid(Which means, Check all dropped items.). If the entity is valid, it will sync the variable to all players. 
 * `item:getData(key, [default])`
  * Gets persisting value of the item object.
 * `item:remove()`
