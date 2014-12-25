@@ -6,9 +6,9 @@ This library provides function to handle attribute of the character object. With
 
 # Extensions
 ### Player
-* `player:updateAttrib(key, value)`
+* `client:updateAttrib(key, value)`
  * Server-side function that increases a player's _key_ attribute by _value_ amount.
-* `player:setAttrib(key, value)`
+* `client:setAttrib(key, value)`
  * Server-side function that overwrites a player's _key_ attribute to _value_.
-* `Player:getAttrib(key, default)`
+* `client:getAttrib(key, default)`
  * Shared function that returns the _key_ attribute or _default_ if it is not set for the player.
