@@ -8,9 +8,6 @@ Having Inventory as Object has following advantages:
 
 To use Inventory Object to other, All you need to do is just create the inventory and assign the inventory on the entity/object.
 
-# Accessing Inventories
-To access specific inventory = nut.item.inventories[inventoryID]
-
 # Properties
 * `id`
  * This is the numeric key for the inventory in the database. This is unique for each item and is shared.
