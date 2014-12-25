@@ -1,7 +1,7 @@
 This library provides function to help you to make something new with NutScript.
 
 # Methods
-## SHARED
+### SHARED
 * `nut.util.include(fileName, state)`
  * Includes the lua file.
 * `nut.util.includeDir(directory, fromLua)`
@@ -16,14 +16,16 @@ This library provides function to help you to make something new with NutScript.
  * Returns whether string is matches or not (not exactly, but partially.)
 * `nut.util.emitQueuedSounds(entity, sounds, delay, spacing, volume, pitch)`
  * Emits Queued Sounds.
-## CLIENTSIDE
+
+### CLIENTSIDE
 * `nut.util.drawBlur(panel, amount, passes)`
  * Draws blurs on the panel. Higher passes, Expensive Quality.
 * `nut.util.drawBlurAt(x, y, w, h, amount, passes)`
  * Draws a blurred rectangle that big as w, h at position x and y with provided amount of passes.
 * `nut.util.drawText(text, x, y, color, alignX, alignY, font, alpha)`
  * Draws a text on certain position with provided parameter.
-## SERVERSIDE
+
+### SERVERSIDE
 * `nut.util.findEmptySpace(entity, filter, spacing, size, height, tolerance)`
  * Find and Return Empty Space near around the entity.
 
@@ -35,8 +37,10 @@ This library provides function to help you to make something new with NutScript.
  * Returns the entity that tied together with provied entity object.
 * `Entity:blastDoor(velocity, lifeTime, ignorePartner)`
  * Blasts door with veloctiy. The door will be restored after certain amount of the time. If ignorePartner is true, This function will blow all partner with the entity.
+
 ## Player
-### SHARED
+
+### SHARED  
 * `Player:isWepRaised()`
  * Returns the Weapon Raise status of the player.
 * `Player:isRunning()`
@@ -49,6 +53,7 @@ This library provides function to help you to make something new with NutScript.
  * Returns whether player is stuck or not.
 * `Player:setRagdolled(state, time, getUpGrace)`
  * Set player ragdolled for certain amount of time if state is `true`.
+
 ### SERVERSIDE
 * `Player:setWepRaised(state)`
  * Set player's weapon raising state.
