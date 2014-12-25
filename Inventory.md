@@ -1,12 +1,10 @@
 # Information
 The Inventory object is pretty important object in the NutScript framework. Not only character's inventory, it can be used on many entity/stuffs in the gamemode. 
 
-Having Inventory as Object has following advantages:
->Good Extensibility,
-
->Good Adaptability
-
->Easy to Manage Items
+Having Inventory as Object has following advantages:  
+  1. Good Extensibility  
+  2. Good Adaptability  
+  3. Easy to Manage Items  
 
 To use Inventory Object to other, All you need to do is just create the inventory and assign the inventory on the entity/object.
 
