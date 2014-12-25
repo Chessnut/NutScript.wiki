@@ -61,7 +61,7 @@ local items = self:getInv():getItems(true)
 for k, v in pairs(items) do
 	if (v.isWeapon) then
 		if (v.isMelee) then
-			v:setData("quality", 100)
+			v:setData("broken", false)
 		elseif (v.isFirearm) then
 			v:setData("jammed", false)
 		end
