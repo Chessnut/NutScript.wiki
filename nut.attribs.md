@@ -4,13 +4,11 @@ This library provides function to handle attribute of the character object. With
 * `nut.attribs.setup(client)`
  * Setups client's attribute.
 
-# Meta Functions 
-### SERVERSIDE
-* `Player:updateAttrib(key, value)`
- * **ADD** the attribute value that has `key`
-* `Player:setAttrib(key, value)`
- * **Set** the attribute value that has `key`
-
-### SHARED
+# Extensions
+### Player
+* `player:updateAttrib(key, value)`
+ * Server-side function that increases a player's _key_ attribute by _value_ amount.
+* `player:setAttrib(key, value)`
+ * Server-side function that overwrites a player's _key_ attribute to _value_.
 * `Player:getAttrib(key, default)`
- * Returns the attribute value that has `key`
+ * Shared function that returns the _key_ attribute or _default_ if it is not set for the player.
