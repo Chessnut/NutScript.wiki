@@ -2,6 +2,7 @@
 The "nut" table is a shared table that holds all of the various information for the NutScript schema. The nut table is primarily for organization of the libraries and its functions in one place rather than scattered around the global table.
 
 ## Libraries
+* [nut.anim](nut.anim)
 * [nut.attribs](nut.attribs)
 * [nut.bar](nut.bar)
 * [nut.char](nut.char)
