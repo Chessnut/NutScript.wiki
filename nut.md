@@ -8,6 +8,7 @@ The "nut" table is a shared table that holds all of the various information for 
 * [nut.char](nut.char)
 * [nut.chat](nut.chat)
 * [nut.config](nut.config)
+* [nut.currency](nut.currency)
 * [nut.data](nut.data)
 * [nut.db](nut.db)
 * [nut.faction](nut.faction)
