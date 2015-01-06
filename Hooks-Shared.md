@@ -11,3 +11,6 @@ This hook is called when player lost his/her stamina.
 
 * boolean "StorageCanTransfer" `Inventory ID` `Player` `Old X` `Old Y` `New X` `New Y` `New Inventory ID`  
 If the hook returns false, the player can’t transfer item to the storage.
+
+* boolean "CanPlayerUseBusiness" `Player` `Item ID`  
+If the hook returns false, player can’t use the business menu.
