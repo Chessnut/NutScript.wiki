@@ -60,9 +60,6 @@ This hook is called when player is performing the sequence.
 * void "OnPlayerLeaveSequence" `Acted Player`  
 This hook is called when player is done performing the sequence.
 
-* boolean "CanPlayerUseBusiness" `Player` `Item ID`  
-If the hook returns false, player can’t use the business menu.
-
 * void "OnTakeShipmentItem" `Player` `Item ID` `Amount`  
 This hook is called when player take items from the shipment.
 
