@@ -16,4 +16,5 @@ The "nut" table is a shared table that holds all of the various information for 
 * [nut.lang](nut.lang)
 * [nut.plugin](nut.plugin)
 * [nut.util](nut.util)
+* [nut.command](nut.command)
 
