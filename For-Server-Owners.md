@@ -13,9 +13,6 @@ To Open NutScript Server, You must fulfill the following requirements:
 Since there is two official schemas that provides good schema development standard, If you're going to make new schema for your community or the server It's not going to be that hard because the code is not obfuscated or not commented.
 
 ## Clarifying the Concept of the Server
-After hosting the server you must clarify your server's concept. If you're just opening the server because you can, It's not going to work so well. Because, If server's concept is empty or vague players usually go rage or minge and ruin the Roleplay Experiment.
+After hosting the server you must clarify your server's concept. If you're opening the server without clear concept, It's not going to work so well. Because, players don't get what to do in the schema and they usually go rage or minge and ruin the Roleplay Experiment.
 
 Since NutScript provides wide variety of plugins and Simple and Clear Development standard, Making or Getting the schema that has good universe won't be that hard.  
-It requires little bit of effort to make your schema more fancy.
-
-# Managing the Server
