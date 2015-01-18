@@ -33,30 +33,31 @@ This step will be described on down below.
 ### Creating Item
 Unless you're making new template/unique item everytime, Making new item won't be that hard. But, Still, There is pretty much ways to create Items.
 * Creating Lua Generated Item  
-In Nutscript, You can create new items with lua. This means you can create many items just like batch process. But, This is pretty hard to describe. If you're skilled enough, You can understand the meaning of this feature by looking at [Example](https://github.com/rebel1324/modernrp/blob/master/plugins/newcitizen/sh_generateitem.lua).
+In Nutscript, You can generate items dynamically. This means you can create many items just like batch process. But, This feature requires some lua knowledge. If you're skilled enough, You can understand the meaning of this feature by looking at [Example](https://github.com/rebel1324/modernrp/blob/master/plugins/newcitizen/sh_generateitem.lua).
 * Creating Base-Derived Item  
 This is Typical and Most-used way to create new items. To create Base-Derived Items, You need to create new folder  on `schema/items`.
 * Creating Unique Item  
-Code Items, nigga.
+Without creating the base folder, you still can add items. But, If the item lua file is not in base folder, It will be unique item which don't has any base.
 
 ## Adding Attributes
 ### Attribute Setup
 Before setting up new attribute, You must think the attribute is necessary and reasonable. You must add **FUNCTIONAL** attribute on your schema. 
-
-### Attribute Usage
-You can use attribute as perk or something mate
+To add new attribute, you must create 'attributes' folder in your '<gamemodename>/schema' folder. After Creating the folder, By making/bringing lua files in the folder, You can register new attributes for your schema.
+Here is some [Examples](https://github.com/rebel1324/modernrp/tree/master/schema/attributes) that might be helpful for registering new attribute.
 
 ## Adding Factions
 ### Faction Setup
-To setup faction
+To add new faction, you must create 'factions' folder in your '<gamemodename>/schema' folder. After Creating the folder, By making/bringing lua files in the folder, You can register new factions for your schema.
+Here is some [Examples](https://github.com/rebel1324/modernrp/tree/master/schema/factions) that might be helpful for registering new factions.
 
-### Faction Usuage
-Faction whitelist 
+Before applying the files on your schema, You must keep in mind the example contains some "schema-only" features.
 
 ## Adding Classes
 ### Class Setup
+To add new class, you must create 'classes' folder in your '<gamemodename>/schema' folder. After Creating the folder, By making/bringing lua files in the folder, You can register new classes for your schema.
+Here is some [Examples](https://github.com/rebel1324/modernrp/tree/master/schema/classes) that might be helpful for registering new classes.
 
-### Class Usage
+Before applying the files on your schema, You must keep in mind the example contains some "schema-only" features.
 
 # Installing Plugins
 ## Installing Manually
@@ -66,3 +67,4 @@ and place those stuffs in `plugins` folder.
 ## Creating on your own
 
 ## Installing from Cloud Repo
+Cloud Repo was worked on by the Chessnut. It's still included in the framework.
