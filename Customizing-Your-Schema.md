@@ -36,15 +36,14 @@ Unless you're making new template/unique item everytime, Making new item won't b
 In Nutscript, You can generate items dynamically. This means you can create many items just like batch process. But, This feature requires some lua knowledge. If you're skilled enough, You can understand the meaning of this feature by looking at [Example](https://github.com/rebel1324/modernrp/blob/master/plugins/newcitizen/sh_generateitem.lua).
 * Creating Base-Derived Item  
 This is Typical and Most-used way to create new items. To create Base-Derived Items, You need to create new folder  on `schema/items`.
+After you creating new folder in your item folder, Place your item lua file in the folder. After then, The Framework will load that item file automatically.
+* Creating Unique Item  
+Without creating the base folder, you still can add items. But, If the item lua file is not in base folder, It will be unique item which don't has any base.
 
 ### Item Coding Tips
 You'll meet some kind of wall If you're coding the item. Here is some guides to avoid that wall.
 * Setting Default Item Data
 To set default item data, You have to use the item's hook `ITEM:onInstanced(id, x, y, instancedObject)`.
-
-After you creating new folder in your item folder, Place your item lua file in the folder. After then, The Framework will load that item file automatically.
-* Creating Unique Item  
-Without creating the base folder, you still can add items. But, If the item lua file is not in base folder, It will be unique item which don't has any base.
 
 ## Adding Attributes
 ### Attribute Setup
