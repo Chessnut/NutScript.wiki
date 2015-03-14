@@ -1,7 +1,7 @@
 This library handles the way characters work in NutScript. The character library handles the loading/saving of characters, as well as its methods and properties.
 
 # Methods
-* `nut.char.create(data, callback)
+* `nut.char.create(data, callback)`
  * A server-side function that inserts a character into the database from the [CharacterCreateInfo](https://github.com/Chessnut/NutScript/wiki/CharacterCreateInfo) data. The callback is called if provided which passes the new character's ID.
 * `nut.char.restore(client, callback, noCache, id)`
  * A server-side function that loads all [Character](https://github.com/Chessnut/NutScript/wiki/Character) objects owned by _client_ from the database. If _callback_ is provided, then the callback will be called with a table of characters passed. If _noCache_ is provided, then the function will always load from the database. If the numeric _id_ is passed, then the function will only load a character with the given ID.
