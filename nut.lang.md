@@ -3,5 +3,5 @@ This library provides function to handle overall language of the schema/framewor
 # Methods
 * `L(key, client[, ...])`
  * The server-side version of the translate function to get a localized version of a message for the player.
-* `L(key, ...)`
+* `L(key[, ...])`
  * The client-side version of the translate function to get a localized message.
