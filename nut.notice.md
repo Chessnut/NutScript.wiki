@@ -1,4 +1,4 @@
-This library is used to handle the display of notifications to players. These notifications can be seen on the top right corner of the screen. This library is a component of the (nut.util)[nut.util] library.
+This library is used to handle the display of notifications to players. These notifications can be seen on the top right corner of the screen. This library is a component of the [nut.util](nut.util) library.
 
 # Method
 * `nut.util.notify(message[, recipient])`
