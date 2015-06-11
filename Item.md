@@ -28,24 +28,24 @@ By having the Item Object, Each item in the gamemode is very unqiue, which means
  * Prints simple data of object. (tostring only returns id).
 * `item:printData()`
  * Prints all data of the item object.
-* `item:call(method, client, entity, ...)`
+* `item:call(method, client, entity[, ...])`
  * Calls the function of the item.
-* `item:hook(name, func)`
- * Calls the hook of the function of the item.
+* `item:hook(name, callback)`
+ * Hooks on to a call for an item function. This makes it easy to add on to item functions like dropping.
 * `item:getOwner()`
- * Returns the actual owner(player) of the item.
+ * Returns the actual owner (a player) of the item.
 * `item:setData(key, value, receivers, noSave, checkEntity)`
  * Sets persisting value to the item object.  
 If `checkEntity` is true, When you set the data of the item, It will check the entity on the ground if the entity is valid(Which means, Check all dropped items.). If the entity is valid, it will sync the variable to all players. 
-* `item:getData(key, [default])`
+* `item:getData(key[, default])`
  * Gets persisting value of the item object.
 * `item:remove()`
- * Removes Item Object.
+ * Removes the item from existence and deletes the entity for the item if dropped.
 * `item:spawn(spawnPosition, spawnAngles)`
  * Spawn item on the world.
 * `item:getEntity()`
- * Gets the current entity that the item object is posessing on.
-* `item:transfer(invID, x, y, client, noReplication, isLogical)`
+ * Gets the current entity that represents the item in the world.
+* `item:transfer(invID[, x, y, client, noReplication, isLogical])`
  * Transfers the item to the other [Inventory](https://github.com/Chessnut/NutScript/wiki/Inventory) Object.
 
 # Examples
