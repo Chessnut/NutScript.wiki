@@ -19,4 +19,4 @@ This library allows developers create new chat commands. This is pretty essensia
  * A shared function to give a table of arguments from given text.
 
 # Structures
-[CommandInfo](https://github.com/Chessnut/NutScript/wiki/CommandInfo)
+* [CommandInfo](https://github.com/Chessnut/NutScript/wiki/CommandInfo)
