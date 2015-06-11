@@ -1,25 +1,22 @@
 This library allows developers create new chat commands. This is pretty essensial library just like character and item. 
 
-# Tables
+# Properties
 * `nut.command.list`
- * Stores all commands list. Every chat commands are stored in here. 
+ * A list of all registered commands.
 
-# Method 
-### SERVERSIDE
+# Methods 
 * `nut.command.findPlayer(client, name)`
- * Find specific player with the provided name.
+ * A server-side function to find specific player with the provided name.
 * `nut.command.run(client, command, arguments)`
- * Runs the command.
+ * A server-side function that runs a command.
 * `nut.command.parse(client, text, realCommand, arguments)`
- * Parses the command.
-
-### CLIENTSIDE
+ * A server-side function to run a command given the player's text.
 * `nut.command.send(command, ...)`
- * Sends commands request to the server from the clientside.
-
-
-### SHARED
+ * A client-side function to request a command to be ran.
 * `nut.command.add(command, data)`
- * Registers chat commands.
+ * A shared function that registers a chat commands.
 * `nut.command.extractArgs(text)`
- * For internal use, This function is made for parsing chat command arguments.
+ * A shared function to give a table of arguments from given text.
+
+# Structures
+[CommandInfo](https://github.com/Chessnut/NutScript/wiki/CommandInfo)
