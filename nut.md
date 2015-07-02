@@ -14,6 +14,7 @@ The "nut" table is a shared table that holds all of the various information for 
 * [nut.date](nut.date)
 * [nut.db](nut.db)
 * [nut.faction](nut.faction)
+* [nut.flag](nut.flag)
 * [nut.item](nut.item)
 * [nut.lang](nut.lang)
 * [nut.log](nut.log)
