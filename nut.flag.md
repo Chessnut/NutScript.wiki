@@ -17,4 +17,4 @@ This library handles the flag system which handles certain permissions for playe
 * `character:getFlags()`
  * Returns all of the character's flags in one string.
 * `character:hasFlags(flags)`
- * Returns whether or not the character has at least one of the flags specified.
+ * Returns a boolean of whether or not the character has at least one of the flags specified.
