@@ -1,4 +1,4 @@
-This library handles the flag system which handles certain permissions for players easily. Note that the functions in this library may say flags, but they also support a single flag.
+This library handles the flag system which handles certain permissions for players easily. Note that the character methods in this library may say flags, but the methods also support a single flag.
 
 # Methods
 * `nut.flag.add(flag, desc[, callback])`
